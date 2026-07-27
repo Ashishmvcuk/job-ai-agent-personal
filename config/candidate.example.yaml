@@ -1,0 +1,12 @@
+name: Example Candidate
+years_experience: 15
+skills: [Kubernetes, GKE, Terraform, CI/CD, GitOps, GCP, AWS, Platform Engineering, SRE, Observability, Microservices, Kafka]
+preferred_roles: [Senior Platform Engineer, Staff Platform Engineer, Platform Engineering Lead, Cloud Architect, Cloud Platform Engineer, Senior DevOps Engineer, DevOps Lead, Site Reliability Engineer, AI Platform Engineer, Infrastructure Architect, Technical Consultant]
+preferred_locations: [United Kingdom, UK remote, UAE, India remote, international remote]
+employment_preferences: [contract, B2B, outside IR35, remote permanent, consultancy]
+minimum_salary: 80000
+minimum_day_rate: 600
+required_keywords: [cloud]
+excluded_keywords: [unpaid, internship, graduate]
+visa_constraints: Can work in the UK and India; other locations require remote contractor engagement or employer-supported relocation.
+

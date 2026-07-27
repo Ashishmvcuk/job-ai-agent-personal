@@ -1,0 +1,15 @@
+weights:
+  title: 20
+  required_skills: 20
+  preferred_skills: 10
+  seniority: 8
+  location: 10
+  remote: 7
+  employment: 8
+  financial_services: 5
+  compensation: 7
+  required_keywords: 5
+penalties:
+  missing_mandatory_skill: 4
+  excluded_keyword: 25
+

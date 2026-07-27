@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: sqlite:///./data/jobs.db
+      PROFILE_PATH: config/candidate.example.yaml
+    volumes: ["./data:/app/data", "./config:/app/config:ro"]
